@@ -10,8 +10,15 @@ syncyarnlock -s -k // updates package.json with versions installed from yarn.loc
 yarn install // updates yarn.lock with current version constraint from package.json
 ```
 
+## upgrade from Jennifer Fu
+
+https://betterprogramming.pub/how-to-upgrade-dependencies-in-package-json-e5546804187f
+
+
+
 ### 2. clean
 
 ```
 $ yarn cache clean
 ```
+
