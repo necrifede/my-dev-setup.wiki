@@ -23,3 +23,14 @@ git submodule update --init --recursive
 git submodule update --recursive --remote
 git pull --recurse-submodules
 ```
+
+## stash only staged changes in Git
+
+took from [stackoverflow](https://stackoverflow.com/questions/14759748/how-can-i-stash-only-staged-changes-in-git)
+1. Stage all your files that you need to stash.
+2. Run `git stash --keep-index`. This command will create a stash with **ALL** of your changes (_staged and unstaged_), but will leave the staged changes in your working directory (still in state staged).
+3. Run `git stash push -m "good stash"`
+4. Now your `"good stash"` has **ONLY staged** files.
+
+Now if you need unstaged files before stash, simply apply first stash (the one created with `--keep-index`) and now you can remove files you stashed to `"good stash"`.
+
