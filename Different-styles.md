@@ -1,3 +1,10 @@
+# Some pages
+
+- Add shadows: https://www.joshwcomeau.com/shadow-palette/
+- Several Loaders: https://cssloaders.github.io/
+- Gradients: https://www.designgradients.com/
+- Shaping images: https://bennettfeely.com/clippy/
+
 # Neumorfism Button
  
 ```html
