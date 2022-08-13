@@ -69,3 +69,28 @@
 </html>
 
 ```
+
+# Almost dropdown with `datalist`
+
+In reality this is more like an autocomplete input.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    </head>
+    <body>
+        <label
+            >Elije el mejor Framework:
+            <input list="frameworks-all" />
+        </label>
+        <datalist id="frameworks-all">
+            <option value="React">React</option>
+            <option value="Vue">Vue</option>
+            <option value="Svelte">Svelte</option>
+            <option value="Angular">Angular</option>
+        </datalist>
+    </body>
+</html>
+
+```
