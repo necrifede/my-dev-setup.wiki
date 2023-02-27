@@ -80,3 +80,28 @@ Copied From Midudev with https://www.robinwieruch.de/react-libraries/
 2. Fly.io
 3. Render
 
+## Testing
+
+Vitest + Playwright + React Testing Library
+
+## React i18n
+
+- react-i18next
+
+## Payments
+
+- React Stripe Elements
+
+## Time in React
+
+anything but not MomentJS
+
+## React desktop apps
+
+- Electro
+- Tauri
+
+## Upload components
+
+- react-dropzone
+- filepond (it has a nice view)
