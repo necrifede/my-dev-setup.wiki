@@ -8,7 +8,7 @@ Copied From Midudev with https://www.robinwieruch.de/react-libraries/
 
 ## Package Manager
 
-default * one: `npm`
+* default * one: `npm`
 * for trying: `pnpm`
 
 ## State Management
@@ -18,5 +18,65 @@ default * one: `npm`
 - `Redux Toolkit` for big software/programs with complex global states
 - To Huge projects, avoid global states and use `React query`, `Apollo` or `Flux`.
 
+## Data Fetching
 
- 
+- `Tanstack Query`/`SWR`
+- `urlQL`
+
+## Routing
+
+- NextJS File System Routing
+- React Router (for projects with complex 'paths' or too many pages)
+- Wouter (smaller alternative, simple path pages)
+
+## CSS styling
+
+- TailwindCSS
+- CSS modules
+- Vanilla extract
+
+(CSS on JS is not desirable)
+
+## React UI Libraries
+
+- 
+
+## React animation
+
+- Framer motion
+- `auto-animate`
+
+## Charts
+
+- Recharts
+
+## Forms
+
+- React Hook Form
+- zod (for validations)
+- to test: tremor, houseform.dev, 
+
+## Authentication
+
+- Supabase Auth
+- Next Auth
+- lucia auth  (to test - from vercel)
+- authjs.dev (to test)
+
+## Hosting
+
+### Web projects
+
+1. Vercel
+2. Netlyfy
+
+### Web projects + Workers (Edge Functions)
+
+1. Cloudflare
+
+### Dockerfiles
+
+1. Railway
+2. Fly.io
+3. Render
+
