@@ -2,14 +2,14 @@ Copied From Midudev with https://www.robinwieruch.de/react-libraries/
 
 ## Create projects
 
-Client Side: `Vite`
-SSR: `Next.js`
-Static: `Astro`
+* Client Side: `Vite`
+* SSR: `Next.js`
+* Static: `Astro`
 
 ## Package Manager
 
-default one: `npm`
-for trying: `pnpm`
+default * one: `npm`
+* for trying: `pnpm`
 
 ## State Management
 
