@@ -107,3 +107,7 @@ anything but not MomentJS
 
 - react-dropzone
 - filepond (it has a nice view)
+
+## Performance
+
+- [million](https://million.dev/)
