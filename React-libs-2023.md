@@ -49,6 +49,8 @@ Copied From Midudev with https://www.robinwieruch.de/react-libraries/
 ## Charts
 
 - Recharts
+- [lightweight-charts](https://github.com/tradingview/lightweight-charts)
+- [apache echarts](https://echarts.apache.org/en/index.html)
 
 ## Forms
 
