@@ -89,6 +89,7 @@ Vitest + Playwright + React Testing Library
 ## React i18n
 
 - react-i18next
+- [A11y Dialog](https://a11y-dialog.netlify.app/)  github https://github.com/KittyGiraudel/a11y-dialog
 
 ## Payments
 
@@ -116,3 +117,16 @@ anything but not MomentJS
 
 - [just](https://github.com/angus-c/just) and their official [site](https://anguscroll.com/just/) A library of zero-dependency npm modules that do just one thing. A guilt-free alternative to those bulkier utility libraries. Ideal for PWA development or whenever bytes are precious.
 
+## Maps
+
+- Leaflet https://leafletjs.com/examples.html
+- mapkick https://chartkick.com/mapkick github https://github.com/ankane/mapkick
+- https://pigeon-maps.js.org/ github https://github.com/mariusandra/pigeon-maps
+
+## Chart
+
+- https://chartkick.com/ 
+
+## 
+
+- 
