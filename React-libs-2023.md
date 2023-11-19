@@ -111,3 +111,8 @@ anything but not MomentJS
 ## Performance
 
 - [million](https://million.dev/)
+
+## Utilities
+
+- [just](https://github.com/angus-c/just) and their official [site](https://anguscroll.com/just/) A library of zero-dependency npm modules that do just one thing. A guilt-free alternative to those bulkier utility libraries. Ideal for PWA development or whenever bytes are precious.
+
