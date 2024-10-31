@@ -16,5 +16,9 @@ https://tanstack.com/query/latest
 
 https://wordlift.io/
 
+### Salary calculation
+
+https://www.kurzy.cz/kalkulacka/porovnani-mzda-osvc-2023-jednoduse/
+
 
 
