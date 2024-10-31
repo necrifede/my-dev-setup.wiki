@@ -12,6 +12,10 @@ https://www.replay.io/
 
 https://tanstack.com/query/latest
 
+### Practical
+
+https://codeinterview.io/blog/reactjs-coding-interview-questions/
+
 ### SEO
 
 https://wordlift.io/
