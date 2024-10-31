@@ -24,5 +24,11 @@ https://wordlift.io/
 
 https://www.kurzy.cz/kalkulacka/porovnani-mzda-osvc-2023-jednoduse/
 
+### Others
+
+https://elsonauto.cz/aktuality/povinna-treti-znacka-na-nosic-kol-omyl/
+
+
+
 
 
