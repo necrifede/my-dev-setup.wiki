@@ -4,6 +4,8 @@ https://gitnation.com/contents/creando-react-impecable-mejores-practicas-para-un
 
 https://gitnation.com/contents/why-you-should-use-redux-in-2024
 
+https://gitnation.com/contents/creando-react-impecable-mejores-practicas-para-un-codigo-mantenible/es
+
 https://blog.logrocket.com/using-material-ui-with-react-hook-form/
 
 https://www.replay.io/
